@@ -1,0 +1,34 @@
+/* camadas de apoio (v2) */
+.camadas{display:block}
+.grupo{border:0;margin:0 0 10px;padding:0}
+.grupo legend{font-size:12.5px;font-weight:600;padding:0;margin-bottom:3px;color:var(--texto-2)}
+.cam{display:flex;align-items:center;gap:9px;padding:4px 2px;font-size:14px;cursor:pointer}
+.cam input{accent-color:var(--verde-escuro);width:16px;height:16px;flex:none}
+.cam input:focus-visible{outline:2px solid var(--verde-escuro);outline-offset:2px}
+.sw{display:inline-block;flex:none;width:26px;height:12px;border-radius:3px;box-sizing:border-box}
+.sw--linha{height:4px;border-radius:2px}
+.sw--contorno{background:transparent;border:2px dashed #888}
+.sw--area{border:1.5px solid #888}
+.sw--ponto{width:12px;height:12px;border-radius:50%;border:1.5px solid #fff;box-shadow:0 0 0 1px rgba(0,0,0,.35);margin:0 7px}
+.pp table.attr{margin-top:6px}
+.pp table.attr td:first-child{width:96px;color:var(--texto-2);vertical-align:top}
+.pp table.attr td:last-child{width:auto;text-align:left;font-variant-numeric:normal}
+
+/* nomes dos municípios vizinhos */
+.leaflet-tooltip.rotulo-mun{background:transparent;border:0;box-shadow:none;padding:0;pointer-events:none;
+  font:600 11.5px Montserrat,Roboto,sans-serif;letter-spacing:.3px;color:#4a4a44;
+  text-shadow:-1px -1px 0 #fff,1px -1px 0 #fff,-1px 1px 0 #fff,1px 1px 0 #fff,0 0 4px #fff}
+.leaflet-tooltip.rotulo-mun::before{display:none}
+
+/* setores desligados e camadas sob o ponto */
+#bloco-ind.off{opacity:.45}
+#bloco-leg[hidden]{display:none}
+.sob{margin-top:10px;padding-top:8px;border-top:1px solid #ddd}
+.sob__t{font-size:11px;font-weight:600;color:var(--texto-2);text-transform:uppercase;letter-spacing:.3px}
+.sob .pp h3{font-size:13px;margin:6px 0 0}
+
+/* legenda da vegetação, sob a caixa da camada */
+.leg-cam{list-style:none;margin:2px 0 8px 27px;padding:0;font-size:12px;color:var(--texto-2)}
+.leg-cam[hidden]{display:none}
+.leg-cam li{display:flex;align-items:center;gap:7px;padding:1.5px 0;line-height:1.25}
+.leg-cam i{flex:none;width:14px;height:10px;border-radius:2px;border:1px solid rgba(0,0,0,.25)}
